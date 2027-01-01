@@ -100,7 +100,7 @@ Spese e Movimenti Finanziari possono essere raggruppati, con una vista che mostr
 
 ## Versioni
 
-[v3.2]: https://docs.google.com/spreadsheets/d/1o_XW2RBx7V8slcOufcDuwUPcTTfnzAA0o5rmI6A--R0/edit?usp=sharing
+[v3.3]: https://docs.google.com/spreadsheets/d/1o_XW2RBx7V8slcOufcDuwUPcTTfnzAA0o5rmI6A--R0/edit?usp=sharing
 
 [v2.1]: https://docs.google.com/spreadsheets/d/1XqJC59epEV-zMwRt0qCgaM_BXF0edMsaPJfv8e_dtzo/edit?usp=sharing
 
@@ -108,8 +108,14 @@ Spese e Movimenti Finanziari possono essere raggruppati, con una vista che mostr
 
 [v1.0]: https://docs.google.com/spreadsheets/d/1pQCYOj4yHN6Sh8pvnGRuUnHgS-XL-s3KXktxWbsPcoY/edit?usp=sharing
 
+### v3.3 (2027-01-01)
+Link di accesso: [link][v3.3]
+
+Novità:
+- Migliorata la UX delle heatmap sui dati finanziari
+- Impostata dimensione standard delle tabelle a 50 righe, facilmente estendibili
+
 ### v3.2 (2026-03-21)
-Link di accesso: [link][v3.2]
 
 Novità:
 - Aggiunta di un calendario con i mesi trascorsi
